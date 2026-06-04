@@ -1,7 +1,9 @@
 ---
-title: title
-description: desc
+title: Building Software Without Overengineering
+description: Learn how to build software products without overengineering. Discover practical engineering standards, developer tooling, framework tradeoffs, and strategies for shipping scalable solutions that prioritize progress over perfection.
 canonical: https://www.mightyvers.com/infocus/solution/building-software-without-overengineering
+slug: building-software-without-overengineering
+category: solution
 ---
 
 
