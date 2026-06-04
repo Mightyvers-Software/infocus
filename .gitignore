@@ -1,0 +1,80 @@
+# =====================================
+# Editorial / Markdown Writing Project
+# =====================================
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# Linux
+*~
+
+# Temporary files
+*.tmp
+*.temp
+*.swp
+*.swo
+*.bak
+
+# Logs
+*.log
+
+# VS Code
+.vscode/
+
+# JetBrains IDEs
+.idea/
+*.iml
+
+# Vim
+.vim/
+
+# Emacs
+*~
+\#*\#
+.\#*
+
+# Obsidian (uncomment if personal workspace settings
+# should not be shared)
+.obsidian/workspace.json
+.obsidian/cache/
+.obsidian/workspace-mobile.json
+
+# Generated exports
+*.pdf
+*.epub
+*.mobi
+*.docx
+*.odt
+*.html
+
+# Build/output folders
+build/
+dist/
+output/
+exports/
+publish/
+
+# Pandoc temporary files
+pandoc-cache/
+
+# Node-based tooling (if used for site generation)
+node_modules/
+
+# Environment files
+.env
+.env.*
+
+# Backup copies
+backup/
+backups/
+archive/
+
+# Keep all writing content tracked
+!*.md
+!*.markdown
